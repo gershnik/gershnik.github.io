@@ -11,11 +11,18 @@ RDPlenty is a streamlined RDP client for macOS. It lets you connect to Windows P
 
 It deliberately avoids some of the complexity and troublesome features found in more general-purpose RDP clients, while adding automation features that are often missing elsewhere.
 
-The app is available for macOS 11 (Big Sur) or greater for Intel and Apple Silicon.
+The app is available for macOS 11 (Big Sur) or later on both Intel and Apple Silicon.
  
-You can obtain it from [AppStore](https://apps.apple.com/us/app/rdplenty/id6812901601) or
-directly download [RDPlenty-1.8.dmg](https://www.gershnik.com/apps/RDPlenty/RDPlenty-1.8.dmg). 
-Both versions currently behave identically.
+You can obtain it in the following ways:
+* From the App Store: [RDPlenty](https://apps.apple.com/us/app/rdplenty/id6812901601)
+* Using Homebrew:
+  
+  ```bash
+  brew install --cask gershnik/repo/rdplenty
+  ```
+* Download: [RDPlenty-1.8.dmg](https://www.gershnik.com/apps/RDPlenty/RDPlenty-1.8.dmg)
+
+All of these currently behave identically.
 
 <hr>
 
@@ -113,3 +120,8 @@ let maillink = document.getElementById('maillink')
 maillink.innerHTML = maillink.getAttribute('data-mail') + '@' + maillink.getAttribute('data-domain')
 maillink.href = 'mailto:' + maillink.getAttribute('data-mail') + '@' + maillink.getAttribute('data-domain') + '?subject=RDPlenty Issue'
 </script>
+
+
+<style>
+  li pre code { font-size: 13px; }
+</style>
